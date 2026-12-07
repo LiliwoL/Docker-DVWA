@@ -44,4 +44,8 @@ $_DVWA[ 'default_phpids_level' ] = 'disabled';
 #   The default is 'disabled'. You can set this to be either 'true' or 'false'.
 $_DVWA[ 'default_phpids_verbose' ] = 'false';
 
+
+# Disable auth page
+$_DVWA[ 'disable_authentication' ] = true;
+
 ?>
